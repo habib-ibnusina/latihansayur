@@ -61,7 +61,7 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/habib/sayur-master/main/public/img/dashboard.png" width="700">
+    <img src="https://github.com/habib-ibnusina/latihansayur/blob/main/public/img/dasboard.png" width="700">
 </p>
 
 <p align="center">
